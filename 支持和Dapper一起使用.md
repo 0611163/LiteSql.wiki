@@ -27,7 +27,7 @@ namespace LiteSqlTest
         }
         #endregion
 
-        #region 测试直接使用Dapper
+        #region 测试使用Dapper
         [TestMethod]
         public void TestUseDapper()
         {
